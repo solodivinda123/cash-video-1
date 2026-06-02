@@ -1,0 +1,6 @@
+{
+  "name": "CASHVIDEO",
+  "description": "Plateforme moderne de récompenses vidéo inspirée de TikTok et CASHVIDEO, avec suivi de portefeuille, historique, dashboard Admin et Super Admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
